@@ -8,6 +8,13 @@
 
 [빠른 실행](#quickstart) · [AI 구조와 기술 요소](#architecture) · [검증과 전후 비교](#validation) · [문제 해결](#troubleshooting) · [발표 PDF](docs/presentation/G075_김지원_밤의증언_AI운영개선.pdf) · [문서·발표자료](#documents) · [버전 기록](CHANGELOG.md)
 
+## 김지원의 기여
+
+- AI가 자기 역할로 볼 수 있는 기억만 검색하도록 범위를 제한했습니다. LangGraph에서 모델이 인용한 기록을 대조하고, 근거가 부족하면 다시 검색하도록 구현했습니다. [판단과 근거 검증](https://github.com/xixvivji/deduction-game/blob/a8a0f018a994dbf8773f1a3c0d5d183e044a016e/game/decision.py)
+- 사람 역할을 자동 입력한 1명과 AI 6명으로 기본 토론 모드 한 판을 끝까지 실행했습니다. AI 판단 72건 중 근거를 다시 검색한 경우는 1건이었습니다. [7인 게임 검증 기록](https://github.com/xixvivji/deduction-game/blob/a8a0f018a994dbf8773f1a3c0d5d183e044a016e/reports/openai-live-v1.md)
+
+![브라우저에서 방을 만들거나 참가하는 게임 시작 화면](<docs/images/service-home.webp>)
+
 ![실시간 마을 탐색 화면](reports/assets/visual-after-map.jpg)
 
 ## 구현된 기능
